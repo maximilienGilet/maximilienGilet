@@ -35,14 +35,3 @@ Startup ou PME, sans CTO senior ou avec une équipe dépassée. Une app qui a de
 **Expertises** : architecture, revue de code, tests, sécurité, CI/CD, mise en prod, développement agentique, intégration d'IA.
 
 **[Réserver 30 minutes](https://cal.com/maximiliengilet/30min)** · [mgilet.xyz](https://www.mgilet.xyz) · [LinkedIn](https://www.linkedin.com/in/maximilien-gilet/) · [YouTube](https://www.youtube.com/@CodeavecMaximilien) · [Malt](https://www.malt.com/profile/maximiliengilet)
-
-## Open source
-
-| Projet | Description |
-|---|---|
-| [react-hooked](https://github.com/maximilienGilet/react-hooked) | Des hooks React à copier dans le projet, sans dépendance à installer. |
-| [notification-bundle](https://github.com/maximilienGilet/notification-bundle) | Bundle Symfony de notifications utilisateur, publié sur Packagist. |
-| [skills](https://github.com/maximilienGilet/skills) | Mes skills pour agents de code : `npx skills add maximilienGilet/skills`. |
-| [sovereign-kit](https://github.com/maximilienGilet/sovereign-kit) | Une installation simple pour faire tourner un modèle d'IA privé chez son hébergeur. |
-| [pi-macos-word-completion](https://github.com/maximilienGilet/pi-macos-word-completion) | Complétion de mots dans Pi avec le dictionnaire natif de macOS. |
-| [linkedin-posts-extractor](https://github.com/maximilienGilet/linkedin-posts-extractor) | Extension Chrome qui exporte ses propres posts LinkedIn. |
