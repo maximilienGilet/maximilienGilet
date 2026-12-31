@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.mgilet.xyz"><img src="assets/hero.svg" width="100%" alt="iMac G3 dont l’écran enchaîne des animations ASCII : champ d’étoiles, donut 3D, plasma, feu."></a>
+  <a href="https://www.mgilet.xyz"><img src="assets/hero.svg" width="100%" alt="Animations ASCII en plein cadre : champ d’étoiles, donut 3D, plasma, feu."></a>
 </p>
 
 # Maximilien Gilet
