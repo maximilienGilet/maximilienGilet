@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.mgilet.xyz"><img src="assets/hero.svg" width="100%" alt="Animations ASCII en plein cadre : champ d’étoiles, donut 3D, plasma, feu."></a>
+  <a href="https://www.mgilet.xyz"><picture><source srcset="assets/hero.avif" type="image/avif"><img src="assets/hero.svg" width="100%" alt="Animations ASCII en plein cadre : champ d’étoiles, donut 3D, plasma, feu."></picture></a>
 </p>
 
 # Maximilien Gilet
