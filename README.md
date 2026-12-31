@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.mgilet.xyz"><img src="assets/hero.svg" width="100%" alt="Monogramme MG en 3D ASCII qui tourne. Votre MVP marche, je le fais tenir en prod."></a>
+  <a href="https://www.mgilet.xyz"><img src="assets/hero.svg" width="100%" alt="Pile de serveurs en 3D ASCII qui s’assemble puis tourne. Votre MVP marche, je le fais tenir en prod."></a>
 </p>
 
 # Maximilien Gilet
